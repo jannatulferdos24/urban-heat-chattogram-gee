@@ -1,0 +1,10 @@
+name: urban-heat-chattogram-gee
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - pip
+  - pip:
+      - earthengine-api

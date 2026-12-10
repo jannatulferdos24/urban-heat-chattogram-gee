@@ -1,5 +1,7 @@
 # Urban Heat Analysis with Landsat 8/9 and Google Earth Engine
 
+[![CI](https://github.com/jannatulferdos24/urban-heat-chattogram-gee/actions/workflows/ci.yml/badge.svg)](https://github.com/jannatulferdos24/urban-heat-chattogram-gee/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) <!-- after Zenodo: add [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+
 Annual land surface temperature (LST) analysis for a city, built on **Landsat 8/9 Collection 2 Level 2**: cloud-masked seasonal composites, LST, NDVI and MNDWI, LST by surface class, a **surface urban heat island (SUHI) intensity** (built-up minus green LST) and the NDVI–LST correlation, for each year in a chosen period.
 
 > **Status.** This code uses the Earth Engine Python API and needs an authenticated Earth Engine account. It was written against the public GEE datasets and checked for syntax, but **it has not been executed end-to-end by the author of this template**. Please run it once on your own account, check the output against your own reference data, and adjust the settings marked `EDIT`.
@@ -26,6 +28,9 @@ Edit at the top of `src/urban_heat_lst.py`: `ROI_COORDS` (default is an approxim
 
 ## Data
 Landsat 8/9 Collection 2 Level 2 (USGS, via Earth Engine: `LANDSAT/LC08/C02/T1_L2`, `LANDSAT/LC09/C02/T1_L2`).
+
+## Continuous integration
+GitHub Actions only checks that the scripts are valid Python (Earth Engine needs credentials, so the analysis itself is not run in CI). Conda users can run `conda env create -f environment.yml`.
 
 ## Citation
 If you use this code, please cite it (a Zenodo DOI can be added after your first release):
